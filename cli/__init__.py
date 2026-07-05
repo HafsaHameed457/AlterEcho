@@ -1,0 +1,1 @@
+"""AlterEcho command-line interface."""

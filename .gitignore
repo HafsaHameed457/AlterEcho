@@ -1,0 +1,50 @@
+# Project plan file
+plan.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+alterecho-env/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+*.log
+dist/
+.vite/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vendor dependencies
+vendor/
+
+# Models & data
+models/*
+!models/.gitkeep
+dataset/
+checkpoints/
+*.onnx
+*.pt
+*.pth
+*.wav
+*.mp3
+*.ogg
+*.flac
